@@ -54,17 +54,12 @@ uninstalling the Application.
 ## 3. Third-Party Network Requests
 
 To populate the storefront with product information and images, the Application
-retrieves content from third-party services when an internet connection is
-available. These requests transmit no personal information. As is inherent to
-any network request, the receiving service may automatically obtain technical
-information, including your IP address and basic device or browser
-characteristics. Such information is governed by the privacy policies of the
-respective third parties and not by this Policy. The third-party services are:
-
-- **DummyJSON** (`dummyjson.com`) — sample product catalog data.
-  Reference: https://dummyjson.com/
-- **Unsplash** (`images.unsplash.com`) — product images.
-  Reference: https://unsplash.com/privacy
+retrieves content from third-party content and image providers when an internet
+connection is available. These requests transmit no personal information. As is
+inherent to any network request, the receiving provider may automatically
+obtain technical information, including your IP address and basic device or
+browser characteristics. Such information is governed by the privacy policies of
+the respective providers and not by this Policy.
 
 Where the party deploying the Application has configured a self-hosted product
 feed, the Application will additionally retrieve catalog data from the
